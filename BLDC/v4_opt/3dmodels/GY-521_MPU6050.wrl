@@ -145,7 +145,7 @@ Transform {
 }
 
 Transform {
-  translation -2.5591 -3.5000 4.6457
+  translation 2.5591 -3.5000 4.6457
   children [
     Shape {
       appearance Appearance {
@@ -161,7 +161,7 @@ Transform {
 }
 
 Transform {
-  translation -2.5591 -3.5000 5.1378
+  translation 2.5591 -3.5000 5.1378
   children [
     Shape {
       appearance Appearance {
@@ -177,7 +177,7 @@ Transform {
 }
 
 Transform {
-  translation -1.5748 -1.1811 5.1575
+  translation 1.5748 -1.1811 5.1575
   children [
     Shape {
       appearance Appearance {
@@ -193,7 +193,7 @@ Transform {
 }
 
 Transform {
-  translation -4.8031 -0.5906 4.6457
+  translation 4.8031 -0.5906 4.6457
   rotation 1 0 0 1.5708
   children [
     Shape {
@@ -210,7 +210,7 @@ Transform {
 }
 
 Transform {
-  translation -4.8031 -6.4173 4.6457
+  translation 4.8031 -6.4173 4.6457
   rotation 1 0 0 1.5708
   children [
     Shape {
@@ -227,7 +227,7 @@ Transform {
 }
 
 Transform {
-  translation -1.5748 -5.7087 5.1181
+  translation 1.5748 -5.7087 5.1181
   children [
     Shape {
       appearance Appearance {
