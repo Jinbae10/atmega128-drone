@@ -1,0 +1,256 @@
+{
+  "board": "D:\\Dev\\202603\\micro\\BLDC\\v4_opt\\drone_v4_opt.kicad_pcb",
+  "timestamp": "2026-11-23T15:46:18",
+  "total_violations": 24,
+  "violation_counts": {
+    "lib_footprint_mismatch": 20,
+    "lib_footprint_issues": 4
+  },
+  "severity_counts": {
+    "error": 0,
+    "warning": 24,
+    "info": 0
+  },
+  "violations": [
+    {
+      "type": "lib_footprint_mismatch",
+      "severity": "warning",
+      "message": "\ud48b\ud504\ub9b0\ud2b8 'R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal'\uc774(\uac00) \ub77c\uc774\ube0c\ub7ec\ub9ac 'Resistor_THT'\uc758 \uc0ac\ubcf8\uacfc \uc77c\uce58\ud558\uc9c0 \uc54a\uc2b5\ub2c8\ub2e4",
+      "location": {
+        "x": 158.0,
+        "y": 99.5,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "lib_footprint_issues",
+      "severity": "warning",
+      "message": "\ud48b\ud504\ub9b0\ud2b8 'MountingHole_2.2mm'\uc744(\ub97c) \ub77c\uc774\ube0c\ub7ec\ub9ac 'MountingHole'\uc5d0\uc11c \ucc3e\uc744 \uc218 \uc5c6\uc2b5\ub2c8\ub2e4",
+      "location": {
+        "x": 129.5,
+        "y": 54.5,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "lib_footprint_mismatch",
+      "severity": "warning",
+      "message": "\ud48b\ud504\ub9b0\ud2b8 'CP_Radial_D6.3mm_P2.50mm'\uc774(\uac00) \ub77c\uc774\ube0c\ub7ec\ub9ac 'Capacitor_THT'\uc758 \uc0ac\ubcf8\uacfc \uc77c\uce58\ud558\uc9c0 \uc54a\uc2b5\ub2c8\ub2e4",
+      "location": {
+        "x": 176.5,
+        "y": 114.0,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "lib_footprint_mismatch",
+      "severity": "warning",
+      "message": "\ud48b\ud504\ub9b0\ud2b8 'R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal'\uc774(\uac00) \ub77c\uc774\ube0c\ub7ec\ub9ac 'Resistor_THT'\uc758 \uc0ac\ubcf8\uacfc \uc77c\uce58\ud558\uc9c0 \uc54a\uc2b5\ub2c8\ub2e4",
+      "location": {
+        "x": 160.8,
+        "y": 95.5,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "lib_footprint_mismatch",
+      "severity": "warning",
+      "message": "\ud48b\ud504\ub9b0\ud2b8 'R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal'\uc774(\uac00) \ub77c\uc774\ube0c\ub7ec\ub9ac 'Resistor_THT'\uc758 \uc0ac\ubcf8\uacfc \uc77c\uce58\ud558\uc9c0 \uc54a\uc2b5\ub2c8\ub2e4",
+      "location": {
+        "x": 160.8,
+        "y": 87.5,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "lib_footprint_mismatch",
+      "severity": "warning",
+      "message": "\ud48b\ud504\ub9b0\ud2b8 'R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal'\uc774(\uac00) \ub77c\uc774\ube0c\ub7ec\ub9ac 'Resistor_THT'\uc758 \uc0ac\ubcf8\uacfc \uc77c\uce58\ud558\uc9c0 \uc54a\uc2b5\ub2c8\ub2e4",
+      "location": {
+        "x": 158.0,
+        "y": 87.5,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "lib_footprint_mismatch",
+      "severity": "warning",
+      "message": "\ud48b\ud504\ub9b0\ud2b8 'Fuse_FRT050-33F_P5.10'\uc774(\uac00) \ub77c\uc774\ube0c\ub7ec\ub9ac 'drone_v4'\uc758 \uc0ac\ubcf8\uacfc \uc77c\uce58\ud558\uc9c0 \uc54a\uc2b5\ub2c8\ub2e4",
+      "location": {
+        "x": 175.0,
+        "y": 121.0,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "lib_footprint_issues",
+      "severity": "warning",
+      "message": "\ud48b\ud504\ub9b0\ud2b8 'MountingHole_2.2mm'\uc744(\ub97c) \ub77c\uc774\ube0c\ub7ec\ub9ac 'MountingHole'\uc5d0\uc11c \ucc3e\uc744 \uc218 \uc5c6\uc2b5\ub2c8\ub2e4",
+      "location": {
+        "x": 186.5,
+        "y": 127.5,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "lib_footprint_mismatch",
+      "severity": "warning",
+      "message": "\ud48b\ud504\ub9b0\ud2b8 'R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal'\uc774(\uac00) \ub77c\uc774\ube0c\ub7ec\ub9ac 'Resistor_THT'\uc758 \uc0ac\ubcf8\uacfc \uc77c\uce58\ud558\uc9c0 \uc54a\uc2b5\ub2c8\ub2e4",
+      "location": {
+        "x": 152.5,
+        "y": 60.0,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "lib_footprint_mismatch",
+      "severity": "warning",
+      "message": "\ud48b\ud504\ub9b0\ud2b8 'R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal'\uc774(\uac00) \ub77c\uc774\ube0c\ub7ec\ub9ac 'Resistor_THT'\uc758 \uc0ac\ubcf8\uacfc \uc77c\uce58\ud558\uc9c0 \uc54a\uc2b5\ub2c8\ub2e4",
+      "location": {
+        "x": 163.5,
+        "y": 99.5,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "lib_footprint_mismatch",
+      "severity": "warning",
+      "message": "\ud48b\ud504\ub9b0\ud2b8 'R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal'\uc774(\uac00) \ub77c\uc774\ube0c\ub7ec\ub9ac 'Resistor_THT'\uc758 \uc0ac\ubcf8\uacfc \uc77c\uce58\ud558\uc9c0 \uc54a\uc2b5\ub2c8\ub2e4",
+      "location": {
+        "x": 158.0,
+        "y": 91.5,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "lib_footprint_mismatch",
+      "severity": "warning",
+      "message": "\ud48b\ud504\ub9b0\ud2b8 'C_Disc_D4.3mm_W1.9mm_P5.00mm'\uc774(\uac00) \ub77c\uc774\ube0c\ub7ec\ub9ac 'Capacitor_THT'\uc758 \uc0ac\ubcf8\uacfc \uc77c\uce58\ud558\uc9c0 \uc54a\uc2b5\ub2c8\ub2e4",
+      "location": {
+        "x": 163.2,
+        "y": 55.44,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "lib_footprint_issues",
+      "severity": "warning",
+      "message": "\ud48b\ud504\ub9b0\ud2b8 'MountingHole_2.2mm'\uc744(\ub97c) \ub77c\uc774\ube0c\ub7ec\ub9ac 'MountingHole'\uc5d0\uc11c \ucc3e\uc744 \uc218 \uc5c6\uc2b5\ub2c8\ub2e4",
+      "location": {
+        "x": 129.5,
+        "y": 127.5,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "lib_footprint_mismatch",
+      "severity": "warning",
+      "message": "\ud48b\ud504\ub9b0\ud2b8 'C_Disc_D4.3mm_W1.9mm_P5.00mm'\uc774(\uac00) \ub77c\uc774\ube0c\ub7ec\ub9ac 'Capacitor_THT'\uc758 \uc0ac\ubcf8\uacfc \uc77c\uce58\ud558\uc9c0 \uc54a\uc2b5\ub2c8\ub2e4",
+      "location": {
+        "x": 150.5,
+        "y": 78.3,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "lib_footprint_mismatch",
+      "severity": "warning",
+      "message": "\ud48b\ud504\ub9b0\ud2b8 'R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal'\uc774(\uac00) \ub77c\uc774\ube0c\ub7ec\ub9ac 'Resistor_THT'\uc758 \uc0ac\ubcf8\uacfc \uc77c\uce58\ud558\uc9c0 \uc54a\uc2b5\ub2c8\ub2e4",
+      "location": {
+        "x": 158.62,
+        "y": 120.5,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "lib_footprint_issues",
+      "severity": "warning",
+      "message": "\ud48b\ud504\ub9b0\ud2b8 'MountingHole_2.2mm'\uc744(\ub97c) \ub77c\uc774\ube0c\ub7ec\ub9ac 'MountingHole'\uc5d0\uc11c \ucc3e\uc744 \uc218 \uc5c6\uc2b5\ub2c8\ub2e4",
+      "location": {
+        "x": 186.5,
+        "y": 54.5,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "lib_footprint_mismatch",
+      "severity": "warning",
+      "message": "\ud48b\ud504\ub9b0\ud2b8 'R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal'\uc774(\uac00) \ub77c\uc774\ube0c\ub7ec\ub9ac 'Resistor_THT'\uc758 \uc0ac\ubcf8\uacfc \uc77c\uce58\ud558\uc9c0 \uc54a\uc2b5\ub2c8\ub2e4",
+      "location": {
+        "x": 158.0,
+        "y": 95.5,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "lib_footprint_mismatch",
+      "severity": "warning",
+      "message": "\ud48b\ud504\ub9b0\ud2b8 'R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal'\uc774(\uac00) \ub77c\uc774\ube0c\ub7ec\ub9ac 'Resistor_THT'\uc758 \uc0ac\ubcf8\uacfc \uc77c\uce58\ud558\uc9c0 \uc54a\uc2b5\ub2c8\ub2e4",
+      "location": {
+        "x": 160.12,
+        "y": 67.0,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "lib_footprint_mismatch",
+      "severity": "warning",
+      "message": "\ud48b\ud504\ub9b0\ud2b8 'D_DO-35_SOD27_P7.62mm_Horizontal'\uc774(\uac00) \ub77c\uc774\ube0c\ub7ec\ub9ac 'Diode_THT'\uc758 \uc0ac\ubcf8\uacfc \uc77c\uce58\ud558\uc9c0 \uc54a\uc2b5\ub2c8\ub2e4",
+      "location": {
+        "x": 152.5,
+        "y": 55.44,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "lib_footprint_mismatch",
+      "severity": "warning",
+      "message": "\ud48b\ud504\ub9b0\ud2b8 'R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal'\uc774(\uac00) \ub77c\uc774\ube0c\ub7ec\ub9ac 'Resistor_THT'\uc758 \uc0ac\ubcf8\uacfc \uc77c\uce58\ud558\uc9c0 \uc54a\uc2b5\ub2c8\ub2e4",
+      "location": {
+        "x": 151.0,
+        "y": 116.4,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "lib_footprint_mismatch",
+      "severity": "warning",
+      "message": "\ud48b\ud504\ub9b0\ud2b8 'R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal'\uc774(\uac00) \ub77c\uc774\ube0c\ub7ec\ub9ac 'Resistor_THT'\uc758 \uc0ac\ubcf8\uacfc \uc77c\uce58\ud558\uc9c0 \uc54a\uc2b5\ub2c8\ub2e4",
+      "location": {
+        "x": 152.5,
+        "y": 70.5,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "lib_footprint_mismatch",
+      "severity": "warning",
+      "message": "\ud48b\ud504\ub9b0\ud2b8 'SW_SS-12D02_P2.00'\uc774(\uac00) \ub77c\uc774\ube0c\ub7ec\ub9ac 'drone_v4'\uc758 \uc0ac\ubcf8\uacfc \uc77c\uce58\ud558\uc9c0 \uc54a\uc2b5\ub2c8\ub2e4",
+      "location": {
+        "x": 178.0,
+        "y": 72.5,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "lib_footprint_mismatch",
+      "severity": "warning",
+      "message": "\ud48b\ud504\ub9b0\ud2b8 'R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal'\uc774(\uac00) \ub77c\uc774\ube0c\ub7ec\ub9ac 'Resistor_THT'\uc758 \uc0ac\ubcf8\uacfc \uc77c\uce58\ud558\uc9c0 \uc54a\uc2b5\ub2c8\ub2e4",
+      "location": {
+        "x": 152.5,
+        "y": 63.5,
+        "unit": "mm"
+      }
+    },
+    {
+      "type": "lib_footprint_mismatch",
+      "severity": "warning",
+      "message": "\ud48b\ud504\ub9b0\ud2b8 'R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal'\uc774(\uac00) \ub77c\uc774\ube0c\ub7ec\ub9ac 'Resistor_THT'\uc758 \uc0ac\ubcf8\uacfc \uc77c\uce58\ud558\uc9c0 \uc54a\uc2b5\ub2c8\ub2e4",
+      "location": {
+        "x": 163.5,
+        "y": 91.5,
+        "unit": "mm"
+      }
+    }
+  ]
+}
